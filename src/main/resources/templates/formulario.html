@@ -1,0 +1,13 @@
+<htm>
+	<head></head>
+	<body>
+		<h1>Formulario</h1>
+		<form th:object="${producto}" action="/form" method="post">
+			<input th:field="{id}" type="hidden" /><br>
+			<input th:field="{nombre}" type="text" /><br>
+			<input th:field="{precio}" type="number" /><br>
+			<input th:field="{categoria}" type="text" /><br>
+			
+		</form>
+	</body>
+</htm>
